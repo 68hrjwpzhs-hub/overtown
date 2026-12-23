@@ -1,2 +1,24 @@
-# overtown
-Dernier verre à Overtown · polar noir en point &amp; click
+# Dernier verre à Overtown
+
+Polar noir en point & click, vue subjective. Miami, octobre 1949. Jeu personnel et non commercial :
+personnages, lieux, textes, paroles et musiques originaux.
+
+## Épisode 1 · « La voix de Ruby » — première partie
+
+- **Le bureau de Ray Navarro**, Flagler Street, 21 h 40 : explorer, lire le Clarion, attendre qu'on frappe.
+- **Odessa Sinclair** : sa fille Ruby a disparu mercredi soir à l'Hôtel Aurora. La façon de l'accueillir et de se faire payer compte.
+- **Le Club Sapphire**, Overtown, 23 h 10 : Pops au bar, Cora dans sa loge, le micro vide sous la poursuite.
+
+## Les mécaniques
+
+- **Interrogatoires** : chaque réponse s'accompagne d'une réaction (un geste, une voix qui se casse). À toi de choisir :
+  le laisser parler, insister, ou lui mettre une preuve sous le nez (choisie dans le carnet). Une accusation sans
+  preuve ferme une porte, une preuve juste en ouvre une.
+- **Le respect** : Odessa, Pops et Cora se souviennent de la façon dont Ray les traite.
+- **Réfléchir** : Ray allume une cigarette ; relier deux indices du carnet en tire un fait.
+- **Souvenirs** : la chanson de Ruby, par fragments, et Okinawa.
+
+## Commandes
+
+Souris ou doigt. Clavier : J ou Tab (carnet), R (réfléchir), H (regarder), Échap (pause), 1-2-3 (choix).
+
