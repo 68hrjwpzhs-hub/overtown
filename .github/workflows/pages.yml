@@ -28,6 +28,8 @@ jobs:
           mkdir site
           unzip -p w.zip godot.wasm > site/index.wasm
           cp index.* site/
+          # le jeu dépasse la taille d'envoi : il arrive en deux morceaux, recollés ici
+          if [ -f site/index.pck.2 ]; then cat site/index.pck.2 >> site/index.pck; rm site/index.pck.2; fi
           ls -la site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
