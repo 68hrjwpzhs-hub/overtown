@@ -15,6 +15,12 @@ personnages, lieux, textes, paroles et musiques originaux.
 - **La loge**, au sous-sol, sans courant : on fouille au briquet.
 - **Le sergent Brannigan** et l'agent Pruitt.
 
+## Troisième partie
+
+- **Le Café Mirador**, 3 h 05 : l'agent Pruitt, seul au comptoir ; Nena, au guichet.
+- **Le Venetian Causeway**, 4 h 40 : la brume, le quatrième réverbère, un choix à faire vite.
+- **La cabine téléphonique** : ce qu'on dit, ou pas, à une mère.
+
 ## Les mécaniques
 
 - **Interrogatoires** : chaque réponse s'accompagne d'une réaction (un geste, une voix qui se casse). À toi de choisir :
