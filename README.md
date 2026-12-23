@@ -9,6 +9,12 @@ personnages, lieux, textes, paroles et musiques originaux.
 - **Odessa Sinclair** : sa fille Ruby a disparu mercredi soir à l'Hôtel Aurora. La façon de l'accueillir et de se faire payer compte.
 - **Le Club Sapphire**, Overtown, 23 h 10 : Pops au bar, Cora dans sa loge, le micro vide sous la poursuite.
 
+## Deuxième partie
+
+- **L'Hôtel Aurora**, Miami Beach, vendredi 17 h 50 : Lou Fenner à la porte du Coral Room, Moses Clay dans son ascenseur.
+- **La loge**, au sous-sol, sans courant : on fouille au briquet.
+- **Le sergent Brannigan** et l'agent Pruitt.
+
 ## Les mécaniques
 
 - **Interrogatoires** : chaque réponse s'accompagne d'une réaction (un geste, une voix qui se casse). À toi de choisir :
